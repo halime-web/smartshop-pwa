@@ -1,0 +1,27 @@
+
+{
+    "id": "./",
+    "name": "SmartShop Ürün Kataloğu",
+    "short_name": "SmartShop",
+    "description": "API destekli akıllı ürün kataloğu",
+    "lang": "tr",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f3f5fa",
+    "theme_color": "#4338ca",
+    "icons": [
+        {
+            "src": "./icons/icon-128.png",
+            "sizes": "128x128",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "./icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}
